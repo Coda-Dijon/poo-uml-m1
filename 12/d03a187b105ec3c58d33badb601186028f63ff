@@ -1,0 +1,49 @@
+README.md
+  s_c3cef38b402f40::t_806468a98e1ae1 24,29,40,44,47,70
+exercices/02-chronotours/README.md
+  s_c3cef38b402f40::t_6a1f0a2551f994 1-90
+exercices/02-chronotours/java/pom.xml
+  s_c3cef38b402f40::t_2efe02cd02c1d4 1-60
+exercices/02-chronotours/java/src/main/java/chrono/ConsoleLogger.java
+  s_c3cef38b402f40::t_ff83214c44f672 1-55
+exercices/02-chronotours/java/src/main/java/chrono/Main.java
+  s_c3cef38b402f40::t_445c29d85a628b 1-13
+exercices/02-chronotours/java/src/test/java/chrono/AcceptanceTest.java
+  s_c3cef38b402f40::t_6849148c79e5f5 1-14
+exercices/02-chronotours/java/src/test/java/chrono/AcceptanceTest.scenario_de_demonstration.approved.txt
+  s_c3cef38b402f40::t_ddcd74dbbd6e32 1-25
+exercices/07-cinecoda/BAREME.md
+  s_c3cef38b402f40::t_0655666b6ae3fd 1-93
+exercices/07-cinecoda/README.md
+  s_c3cef38b402f40::t_d1e4f4c6336abb 1-178
+exercices/07-cinecoda/java/pom.xml
+  s_c3cef38b402f40::t_0f6bbe241a8559 1-60
+exercices/07-cinecoda/java/src/main/java/cine/ConsoleLogger.java
+  s_c3cef38b402f40::t_7239df9f832a92 1-55
+exercices/07-cinecoda/java/src/main/java/cine/Main.java
+  s_c3cef38b402f40::t_c0be94205f9c69 1-13
+exercices/07-cinecoda/java/src/test/java/cine/AcceptanceTest.java
+  s_c3cef38b402f40::t_9ba435f4d06e4b 1-14
+exercices/07-cinecoda/java/src/test/java/cine/AcceptanceTest.scenario_de_demonstration.approved.txt
+  s_c3cef38b402f40::t_f1082e8ddd27cc 1-54
+slides/slides/02-piliers-objet.md
+  s_c3cef38b402f40::t_7052e56cb278e0 58
+slides/slides/07-evaluation-cinecoda.md
+  s_c3cef38b402f40::t_0330831e7f19a2 71,136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "12d03a187b105ec3c58d33badb601186028f63ff",
+  "prompts": {},
+  "sessions": {
+    "s_c3cef38b402f40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6827b6fb-9b13-409b-976b-bb2ce9ae49d8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

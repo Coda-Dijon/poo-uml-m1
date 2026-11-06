@@ -195,10 +195,10 @@ Faire ouvrir mermaid.live maintenant : ils en auront besoin dans 2 minutes.
 # Le téléphone arabe du modèle
 
 <div class="steps">
-<div><span class="n">5 min</span><ph-pencil-simple-line-duotone /><span class="t">Dessiner</span><span class="d">votre besoin, sans texte</span></div>
-<div><span class="n">→</span><ph-swap-duotone /><span class="t">Échanger</span><span class="d">seulement le dessin</span></div>
-<div><span class="n">3 min</span><ph-note-pencil-duotone /><span class="t">Réécrire</span><span class="d">le besoin de l'autre</span></div>
-<div class="is-key"><span class="n">2 min</span><ph-magnifying-glass-duotone /><span class="t">Comparer</span><span class="d">perdu ? ajouté ?</span></div>
+<div v-click><span class="n">5 min</span><ph-pencil-simple-line-duotone /><span class="t">Dessiner</span><span class="d">votre besoin, sans texte</span></div>
+<div v-click><span class="n">→</span><ph-swap-duotone /><span class="t">Échanger</span><span class="d">seulement le dessin</span></div>
+<div v-click><span class="n">3 min</span><ph-note-pencil-duotone /><span class="t">Réécrire</span><span class="d">le besoin de l'autre</span></div>
+<div v-click class="is-key"><span class="n">2 min</span><ph-magnifying-glass-duotone /><span class="t">Comparer</span><span class="d">perdu ? ajouté ?</span></div>
 </div>
 
 <!--

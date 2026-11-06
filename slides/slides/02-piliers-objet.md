@@ -16,7 +16,7 @@ On code d'abord, on met des mots dessus ensuite.
 
 <div class="hero-icon">
 <ph-cube-duotone />
-<p>Que des attributs privés, des getters et des setters : <mark>est-ce de l'objet ?</mark></p>
+<p v-click>Que des attributs privés, des getters et des setters : <mark>est-ce de l'objet ?</mark></p>
 </div>
 
 <!--
@@ -55,13 +55,13 @@ portée de la machine, réserve de chronitons suffisante.
 # La mission
 
 <div class="steps">
-<div><span class="n">10 min</span><ph-text-aa-duotone /><span class="t">Vocabulaire</span><span class="d">noms et verbes</span></div>
-<div><span class="n">15 min</span><ph-tree-structure-duotone /><span class="t">Diagramme</span><span class="d">papier ou Mermaid</span></div>
-<div><span class="n">30 min</span><ph-code-duotone /><span class="t">Code</span><span class="d">modèle + <code>Main</code></span></div>
-<div class="is-key"><span class="n">5 min</span><ph-check-circle-duotone /><span class="t">Vert</span><span class="d"><code>mvn test</code></span></div>
+<div v-click><span class="n">10 min</span><ph-text-aa-duotone /><span class="t">Vocabulaire</span><span class="d">noms et verbes</span></div>
+<div v-click><span class="n">15 min</span><ph-tree-structure-duotone /><span class="t">Diagramme</span><span class="d">papier ou Mermaid</span></div>
+<div v-click><span class="n">30 min</span><ph-code-duotone /><span class="t">Code</span><span class="d">modèle + <code>Main</code></span></div>
+<div v-click class="is-key"><span class="n">5 min</span><ph-check-circle-duotone /><span class="t">Vert</span><span class="d"><code>mvn test</code></span></div>
 </div>
 
-<p class="punch">Aucune notion imposée. Défendez vos choix.</p>
+<p v-click class="punch">Aucune notion imposée. Défendez vos choix.</p>
 
 <div class="source">Énoncé : poo-uml-m1 · exercices/02-chronotours</div>
 

@@ -114,9 +114,9 @@ log.info("→ casier " + casier.numero());
 <div>
 
 <div class="steps" style="flex-direction:column;margin-top:0">
-<div style="border-left:4px solid var(--line);min-height:0"><span class="t"><ph-pencil-simple-line-duotone /> Écrire l'usage</span></div>
-<div style="border-left:4px solid var(--line);border-top:none;min-height:0"><span class="t"><ph-magic-wand-duotone /> Générer</span></div>
-<div class="is-key" style="border-left:4px solid var(--line);border-top:none;min-height:0"><span class="t"><ph-check-circle-duotone /> Rouge → vert</span></div>
+<div v-click style="border-left:4px solid var(--line);min-height:0"><span class="t"><ph-pencil-simple-line-duotone /> Écrire l'usage</span></div>
+<div v-click style="border-left:4px solid var(--line);border-top:none;min-height:0"><span class="t"><ph-magic-wand-duotone /> Générer</span></div>
+<div v-click class="is-key" style="border-left:4px solid var(--line);border-top:none;min-height:0"><span class="t"><ph-check-circle-duotone /> Rouge → vert</span></div>
 </div>
 
 </div>
@@ -144,9 +144,9 @@ Le diagramme dit quoi. L'usage force à décider comment on l'appelle.
 </div>
 
 <div class="steps" style="margin-top:28px">
-<div><span class="n">1</span><span class="t">Packages</span></div>
-<div><span class="n">2</span><span class="t">Classes</span></div>
-<div class="is-key"><span class="n">3</span><span class="t">Analyse</span></div>
+<div v-click><span class="n">1</span><span class="t">Packages</span></div>
+<div v-click><span class="n">2</span><span class="t">Classes</span></div>
+<div v-click class="is-key"><span class="n">3</span><span class="t">Analyse</span></div>
 </div>
 
 <!--
@@ -271,9 +271,9 @@ Points de contrôle :
 # Du code au diagramme : ChronoTours hexagonal
 
 <div class="steps">
-<div><span class="n">10 min</span><ph-package-duotone /><span class="t">Packages</span><span class="d">le sens des dépendances</span></div>
-<div><span class="n">15 min</span><ph-tree-structure-duotone /><span class="t">Classes</span><span class="d"><code>domain</code> et <code>application</code></span></div>
-<div class="is-key"><span class="n">15 min</span><ph-magnifying-glass-duotone /><span class="t">Analyse</span><span class="d">facile ? coûteux ?</span></div>
+<div v-click><span class="n">10 min</span><ph-package-duotone /><span class="t">Packages</span><span class="d">le sens des dépendances</span></div>
+<div v-click><span class="n">15 min</span><ph-tree-structure-duotone /><span class="t">Classes</span><span class="d"><code>domain</code> et <code>application</code></span></div>
+<div v-click class="is-key"><span class="n">15 min</span><ph-magnifying-glass-duotone /><span class="t">Analyse</span><span class="d">facile ? coûteux ?</span></div>
 </div>
 
 <div class="source">Code : github.com/Coda-Dijon/modelisation-poo · branche correction · 01-chronotours/java/src/main/java/chrono</div>

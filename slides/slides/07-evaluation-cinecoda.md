@@ -113,14 +113,14 @@ l'évolution de leur réflexion, hésitations comprises. Un seul gros commit : �
 # 4 heures
 
 <div class="steps">
-<div><span class="n">45 min</span><ph-pencil-simple-line-duotone /><span class="t">Concevoir</span><span class="d">glossaire, diagramme</span></div>
-<div class="is-key"><span class="n">15 min</span><ph-users-duotone /><span class="t">Point d'étape</span><span class="d">avec un autre étudiant</span></div>
-<div><span class="n">1h45</span><ph-code-duotone /><span class="t">Coder</span><span class="d">le modèle</span></div>
-<div><span class="n">45 min</span><ph-check-circle-duotone /><span class="t">Démontrer</span><span class="d"><code>Main</code>, test vert</span></div>
-<div><span class="n">30 min</span><ph-git-commit-duotone /><span class="t">Finir</span><span class="d">commits, relecture</span></div>
+<div v-click><span class="n">45 min</span><ph-pencil-simple-line-duotone /><span class="t">Concevoir</span><span class="d">glossaire, diagramme</span></div>
+<div v-click class="is-key"><span class="n">15 min</span><ph-users-duotone /><span class="t">Point d'étape</span><span class="d">avec un autre étudiant</span></div>
+<div v-click><span class="n">1h45</span><ph-code-duotone /><span class="t">Coder</span><span class="d">le modèle</span></div>
+<div v-click><span class="n">45 min</span><ph-check-circle-duotone /><span class="t">Démontrer</span><span class="d"><code>Main</code>, test vert</span></div>
+<div v-click><span class="n">30 min</span><ph-git-commit-duotone /><span class="t">Finir</span><span class="d">commits, relecture</span></div>
 </div>
 
-<p class="punch">Lisez le <code>.approved.txt</code> <mark>avant</mark>. Ne le modifiez pas.</p>
+<p v-click class="punch">Lisez le <code>.approved.txt</code> <mark>avant</mark>. Ne le modifiez pas.</p>
 
 <!--
 - Lecture de l'énoncé, glossaire, diagramme de classes : 45 min

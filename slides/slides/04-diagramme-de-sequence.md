@@ -128,14 +128,14 @@ sequenceDiagram
 # Du code au diagramme de séquence
 
 <div class="steps">
-<div><span class="n">1</span><ph-target-duotone /><span class="t">Un scénario</span><span class="d">pas tout le système</span></div>
-<div><span class="n">2</span><ph-door-open-duotone /><span class="t">Le point d'entrée</span><span class="d">contrôleur, <code>Main</code></span></div>
-<div><span class="n">3</span><ph-footprints-duotone /><span class="t">Suivre</span><span class="d">chaque appel</span></div>
-<div><span class="n">4</span><ph-scissors-duotone /><span class="t">Omettre</span><span class="d">framework, getters</span></div>
-<div class="is-key"><span class="n">5</span><ph-git-branch-duotone /><span class="t">Les erreurs</span><span class="d">avec <code>alt</code></span></div>
+<div v-click><span class="n">1</span><ph-target-duotone /><span class="t">Un scénario</span><span class="d">pas tout le système</span></div>
+<div v-click><span class="n">2</span><ph-door-open-duotone /><span class="t">Le point d'entrée</span><span class="d">contrôleur, <code>Main</code></span></div>
+<div v-click><span class="n">3</span><ph-footprints-duotone /><span class="t">Suivre</span><span class="d">chaque appel</span></div>
+<div v-click><span class="n">4</span><ph-scissors-duotone /><span class="t">Omettre</span><span class="d">framework, getters</span></div>
+<div v-click class="is-key"><span class="n">5</span><ph-git-branch-duotone /><span class="t">Les erreurs</span><span class="d">avec <code>alt</code></span></div>
 </div>
 
-<p class="punch">Choisi, pas exhaustif.</p>
+<p v-click class="punch">Choisi, pas exhaustif.</p>
 
 <!--
 1. Choisir un scénario précis : une requête, un cas nominal. Pas « tout le système ».
@@ -195,12 +195,12 @@ Sur une séquence, ça se voit immédiatement : un éventail de flèches courtes
 # ChronoTours, version hexagonale
 
 <div class="steps">
-<div><span class="n">20 min</span><ph-path-duotone /><span class="t">Nominal</span><span class="d">de HTTP à la sauvegarde</span></div>
-<div><span class="n">10 min</span><ph-prohibit-duotone /><span class="t">Refus</span><span class="d">où va <code>JumpRefused</code> ?</span></div>
-<div class="is-key"><span class="n">5 min</span><ph-scales-duotone /><span class="t">Comparer</span><span class="d">avec le <code>Main</code> console</span></div>
+<div v-click><span class="n">20 min</span><ph-path-duotone /><span class="t">Nominal</span><span class="d">de HTTP à la sauvegarde</span></div>
+<div v-click><span class="n">10 min</span><ph-prohibit-duotone /><span class="t">Refus</span><span class="d">où va <code>JumpRefused</code> ?</span></div>
+<div v-click class="is-key"><span class="n">5 min</span><ph-scales-duotone /><span class="t">Comparer</span><span class="d">avec le <code>Main</code> console</span></div>
 </div>
 
-<p class="punch"><code>POST /travellers/{id}/jumps</code></p>
+<p v-click class="punch"><code>POST /travellers/{id}/jumps</code></p>
 
 <div class="source">Code : github.com/Coda-Dijon/modelisation-poo · branche correction · 01-chronotours/java · point d'entrée : infrastructure/web/JumpController</div>
 

@@ -322,10 +322,10 @@ Laisser 1 minute de lecture silencieuse. Demander : combien de raisons de change
 # Évaluer, puis faire évoluer
 
 <div class="steps">
-<div><span class="n">15 min</span><ph-magnifying-glass-duotone /><span class="t">Rétro-modéliser</span><span class="d"><code>AVANT.md</code></span></div>
-<div><span class="n">15 min</span><ph-clipboard-text-duotone /><span class="t">Auditer</span><span class="d">une violation par lettre</span></div>
-<div><span class="n">15 min</span><ph-compass-tool-duotone /><span class="t">Cibler</span><span class="d"><code>APRES.md</code>, 2 patterns max</span></div>
-<div class="is-key"><span class="n">20 min</span><ph-wrench-duotone /><span class="t">Refactorer</span><span class="d">un axe, test vert</span></div>
+<div v-click><span class="n">15 min</span><ph-magnifying-glass-duotone /><span class="t">Rétro-modéliser</span><span class="d"><code>AVANT.md</code></span></div>
+<div v-click><span class="n">15 min</span><ph-clipboard-text-duotone /><span class="t">Auditer</span><span class="d">une violation par lettre</span></div>
+<div v-click><span class="n">15 min</span><ph-compass-tool-duotone /><span class="t">Cibler</span><span class="d"><code>APRES.md</code>, 2 patterns max</span></div>
+<div v-click class="is-key"><span class="n">20 min</span><ph-wrench-duotone /><span class="t">Refactorer</span><span class="d">un axe, test vert</span></div>
 </div>
 
 <!--

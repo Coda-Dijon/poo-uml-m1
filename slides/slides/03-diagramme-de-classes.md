@@ -265,10 +265,10 @@ layout: statement
 # Du besoin au code
 
 <div class="steps">
-<div><span class="n">10 min</span><ph-book-open-text-duotone /><span class="t">Glossaire</span><span class="d"><code>GLOSSAIRE.md</code></span></div>
-<div><span class="n">25 min</span><ph-tree-structure-duotone /><span class="t">Diagramme</span><span class="d">avec multiplicités</span></div>
-<div><span class="n">10 min</span><ph-users-duotone /><span class="t">Revue croisée</span><span class="d">2 remarques données, 2 reçues</span></div>
-<div class="is-key"><span class="n">25 min</span><ph-code-duotone /><span class="t">Code</span><span class="d"><code>mvn test</code> vert</span></div>
+<div v-click><span class="n">10 min</span><ph-book-open-text-duotone /><span class="t">Glossaire</span><span class="d"><code>GLOSSAIRE.md</code></span></div>
+<div v-click><span class="n">25 min</span><ph-tree-structure-duotone /><span class="t">Diagramme</span><span class="d">avec multiplicités</span></div>
+<div v-click><span class="n">10 min</span><ph-users-duotone /><span class="t">Revue croisée</span><span class="d">2 remarques données, 2 reçues</span></div>
+<div v-click class="is-key"><span class="n">25 min</span><ph-code-duotone /><span class="t">Code</span><span class="d"><code>mvn test</code> vert</span></div>
 </div>
 
 <!--

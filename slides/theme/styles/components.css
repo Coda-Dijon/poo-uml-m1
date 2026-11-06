@@ -626,23 +626,31 @@
 .icon-cards.compact .icon-card { min-height: 0; padding: 18px 20px; }
 .icon-cards.compact .icon-card svg { width: 52px !important; height: 52px !important; }
 
-/* --- Notes du présentateur : texte foncé, contrasté --- */
-.slidev-note {
-  --tw-prose-body: #080331;
-  --tw-prose-bullets: #080331;
-  --tw-prose-counters: #080331;
-  --tw-prose-bold: #080331;
-  --tw-prose-code: #080331;
-  color: #080331 !important;
+/* --- Notes du présentateur : noir sur blanc, quel que soit le thème --- */
+.slidev-note,
+html.dark .slidev-note {
+  --tw-prose-body: #000;
+  --tw-prose-bullets: #000;
+  --tw-prose-counters: #000;
+  --tw-prose-bold: #000;
+  --tw-prose-code: #000;
+  --tw-prose-invert-body: #000;
+  --tw-prose-invert-bullets: #000;
+  --tw-prose-invert-counters: #000;
+  --tw-prose-invert-bold: #000;
+  --tw-prose-invert-code: #000;
+  background: #fff !important;
+  color: #000 !important;
   font-family: 'Lexend Variable', sans-serif !important;
   font-size: 18px !important;
   font-weight: 400;
   line-height: 1.55 !important;
 }
-.slidev-note p, .slidev-note li { color: #080331 !important; margin: 0.35em 0 !important; }
-.slidev-note li::marker { color: #080331; }
+.slidev-note *, html.dark .slidev-note * { color: #000 !important; }
+.slidev-note p, .slidev-note li { margin: 0.35em 0 !important; }
+.slidev-note li::marker { color: #000 !important; }
 .slidev-note strong { font-weight: 700; }
 .slidev-note :not(pre) > code {
-  background: #EEF0F7; color: #080331; border: 1px solid #D6D9E8;
+  background: #F1F1F1 !important; border: 1px solid #CCC;
   border-radius: 4px; padding: 1px 5px; font-weight: 500;
 }

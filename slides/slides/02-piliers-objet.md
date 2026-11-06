@@ -14,15 +14,15 @@ On code d'abord, on met des mots dessus ensuite.
 
 # « Objet », ça vous évoque quoi ?
 
-> **3 mots** chacun, puis mise en commun.
-
-<p class="lead mt-8">Et une question pour lancer le débat :</p>
-
-<div class="box box--accent mt-4">
-<p>Une classe qui n'a que des attributs privés, des getters et des setters : <strong>est-ce de l'objet ?</strong></p>
+<div class="hero-icon">
+<ph-cube-duotone />
+<p>Que des attributs privés, des getters et des setters : <mark>est-ce de l'objet ?</mark></p>
 </div>
 
 <!--
+D'abord : 3 mots chacun sur "objet", puis mise en commun au tableau.
+
+Ensuite, la question à l'écran pour lancer le débat.
 Ne pas trancher maintenant. On y revient au débrief avec setChronitons().
 Réponse attendue en fin de partie : non, c'est une structure de données déguisée.
 Un objet protège des règles et a un comportement.
@@ -36,28 +36,39 @@ layout: statement
 
 # ChronoTours, l'agence de voyage dans le temps
 
-Un client qui croise son propre passé risque de **détruire l'univers**.
+<div class="hero-icon">
+<ph-clock-counter-clockwise-duotone />
+<p>Croiser son propre passé peut <mark>détruire l'univers</mark>.</p>
+</div>
+
+<!--
+Pitch : ChronoTours vend des sauts dans le temps. Trois machines (Cabine, DeLorean, Portail),
+chacune avec sa règle de coût et de portée, payées en chronitons.
+Les règles : pas avant 1885 (invention de la machine), pas de paradoxe (revenir à une année déjà visitée),
+portée de la machine, réserve de chronitons suffisante.
+-->
 
 ---
 
-<span class="kicker">Pratique · ChronoTours</span>
+<span class="kicker">Pratique · ChronoTours · 1h · binôme</span>
 
 # La mission
 
-<span class="timer">1h · binôme · Java sans framework</span>
+<div class="steps">
+<div><span class="n">10 min</span><ph-text-aa-duotone /><span class="t">Vocabulaire</span><span class="d">noms et verbes</span></div>
+<div><span class="n">15 min</span><ph-tree-structure-duotone /><span class="t">Diagramme</span><span class="d">papier ou Mermaid</span></div>
+<div><span class="n">30 min</span><ph-code-duotone /><span class="t">Code</span><span class="d">modèle + <code>Main</code></span></div>
+<div class="is-key"><span class="n">5 min</span><ph-check-circle-duotone /><span class="t">Vert</span><span class="d"><code>mvn test</code></span></div>
+</div>
 
-| Étape | Durée | Livrable |
-| --- | --- | --- |
-| Relever le vocabulaire (noms, verbes) | 10 min | Une liste |
-| Dessiner un diagramme de classes | 15 min | Papier ou Mermaid |
-| Coder le modèle et le `Main` du scénario | 30 min | Du Java |
-| Faire passer le test d'acceptance | 5 min | `mvn test` au vert |
-
-<p class="mt-6"><strong>Aucune notion de POO n'est imposée.</strong> Modélisez comme il vous semble juste, et soyez prêts à défendre vos choix.</p>
+<p class="punch">Aucune notion imposée. Défendez vos choix.</p>
 
 <div class="source">Énoncé : poo-uml-m1 · exercices/02-chronotours</div>
 
 <!--
+Java sans framework. Aucune notion de POO n'est imposée : ils modélisent comme il leur semble juste.
+Le test d'acceptance compare la sortie de Main au fichier approved.
+
 Circuler, poser des questions plutôt que donner la solution :
 1. Qui sait combien coûte un saut : le voyageur ou la machine ?
 2. Si demain on achète une 4e machine, quels fichiers devez-vous modifier ?
@@ -71,13 +82,18 @@ Circuler, poser des questions plutôt que donner la solution :
 
 # Montrez-nous votre modèle
 
-2 ou 3 binômes présentent leur diagramme. Pour chacun :
-
-1. Combien de classes ? Lesquelles ont un **comportement** ?
-2. Où sont vérifiées les **règles** (avant 1885, paradoxe, portée, réserve) ?
-3. Pour ajouter une 4ᵉ machine, combien de fichiers **existants** faut-il modifier ?
+<div class="icon-cards c3">
+<div class="icon-card"><ph-hash-duotone /><span class="t">Combien de classes ?</span><span class="d">lesquelles agissent ?</span></div>
+<div class="icon-card"><ph-shield-check-duotone /><span class="t">Où sont les règles ?</span><span class="d">1885, paradoxe, portée, réserve</span></div>
+<div class="icon-card is-key"><ph-plus-circle-duotone /><span class="t">Une 4ᵉ machine ?</span><span class="d">combien de fichiers modifiés ?</span></div>
+</div>
 
 <!--
+2 ou 3 binômes présentent leur diagramme. Pour chacun :
+1. Combien de classes ? Lesquelles ont un comportement ?
+2. Où sont vérifiées les règles (avant 1885, paradoxe, portée, réserve) ?
+3. Pour ajouter une 4e machine, combien de fichiers existants faut-il modifier ?
+
 Ce qu'on s'attend à voir émerger, et ce dont on parle alors :
 - une classe par machine avec cost() : héritage et polymorphisme
 - if (machine.equals("Cabine")) ... : chaque nouvelle machine modifie ce if
@@ -92,11 +108,11 @@ Ce qu'on s'attend à voir émerger, et ce dont on parle alors :
 
 <span class="kicker">Concepts · Encapsulation</span>
 
-# Une règle vit dans l'objet qui détient l'information
+# La règle vit dans l'objet qui sait
 
 <div class="code-duo">
 <div>
-<span class="code-duo__label">Ce qu'on voit souvent</span>
+<span class="code-duo__label"><ph-x-circle-duotone /> Ce qu'on voit souvent</span>
 
 ```java
 // Main.java
@@ -110,25 +126,30 @@ marty.setChronitons(-50);
 
 </div>
 <div>
-<span class="code-duo__label">L'objet protège sa règle</span>
+<span class="code-duo__label"><ph-check-circle-duotone /> L'objet protège sa règle</span>
 
 ```java
-public void jumpTo(int targetYear, TimeMachine machine) {
-    // Vérifier d'abord : un refus ne change rien
-    checkTargetYear(targetYear);
-    machine.checkRange(distanceTo(targetYear));
-    int cost = quote(machine, targetYear);
+public void jumpTo(int year, TimeMachine machine) {
+    checkTargetYear(year);
+    machine.checkRange(distanceTo(year));
+    int cost = quote(machine, year);
     checkChronitons(cost);
-    // Modifier ensuite
+
     chronitons -= cost;
-    journey.add(targetYear);
+    journey.add(year);
 }
 ```
 
 </div>
 </div>
 
-Pas de setter. `journey()` renvoie une **copie non modifiable** : `Main` ne peut pas réécrire l'histoire.
+<!--
+À gauche : la règle est dans Main, et rien n'empêche de la contourner (setChronitons(-50)).
+À droite : la règle est dans TimeTraveller, qui détient l'information.
+- Vérifier d'abord, modifier ensuite : un refus ne change rien à l'état.
+- Pas de setter.
+- journey() renvoie une copie non modifiable : Main ne peut pas réécrire l'histoire.
+-->
 
 ---
 
@@ -136,7 +157,7 @@ Pas de setter. `journey()` renvoie une **copie non modifiable** : `Main` ne peut
 
 # Chaque machine connaît sa règle
 
-<div class="grid grid-cols-2 gap-8">
+<div class="grid grid-cols-[3fr_2fr] gap-10">
 <div>
 
 ```java
@@ -145,7 +166,6 @@ public abstract class TimeMachine {
 
     public abstract int cost(int years);
 
-    // Par défaut : portée illimitée
     public void checkRange(int years) { }
 }
 
@@ -163,13 +183,19 @@ public class Cabin extends TimeMachine {
 </div>
 <div>
 
-- **Abstraction** : le voyageur ne connaît que `TimeMachine`, pas la Cabine.
-- **Polymorphisme** : `machine.cost(years)` exécute la règle de la machine réelle, **sans `if` ni `instanceof`**.
-- **Classe abstraite** ici, car il y a un **état commun** (le nom) et un comportement par défaut.
-- Une **interface** aurait suffi s'il n'y avait qu'un contrat de comportement.
+<p class="punch" style="margin-top:0"><code>machine.cost(years)</code></p>
+<p class="punch">Sans <code>if</code>.<br/>Sans <code>instanceof</code>.</p>
 
 </div>
 </div>
+
+<!--
+- Abstraction : le voyageur ne connaît que TimeMachine, pas la Cabine.
+- Polymorphisme : machine.cost(years) exécute la règle de la machine réelle, sans if ni instanceof.
+- Classe abstraite ici, car il y a un état commun (le nom) et un comportement par défaut
+  (checkRange vide = portée illimitée).
+- Une interface aurait suffi s'il n'y avait qu'un contrat de comportement.
+-->
 
 ---
 
@@ -177,7 +203,7 @@ public class Cabin extends TimeMachine {
 
 # Le modèle de référence
 
-```mermaid {scale: 0.55}
+```mermaid {scale: 0.58}
 classDiagram
     class TimeTraveller {
         +AGENCY_YEAR$ int = 2026
@@ -216,14 +242,12 @@ Points à souligner :
 
 <span class="kicker">Concepts · Composition vs héritage</span>
 
-# Et si l'agence achetait une Cabine-Portail ?
-
-Portée limitée à 100 ans **comme la Cabine**, 2 chronitons par année **comme le Portail**.
+# Et une Cabine-Portail ?
 
 <div class="grid grid-cols-2 gap-8 mt-4">
 <div>
 
-```mermaid {scale: 0.75}
+```mermaid {scale: 0.8}
 classDiagram
     TimeMachine <|-- Cabin
     TimeMachine <|-- Portal
@@ -236,12 +260,19 @@ classDiagram
 </div>
 <div>
 
-- Java n'a pas d'héritage multiple : on **copie** une des deux règles.
-- 3 règles de coût × 2 règles de portée = **6 classes**. Ajoutez la règle « années bissextiles » : 12.
-- L'héritage fige des **combinaisons**. Ici, ce qui varie, ce sont des **règles indépendantes**.
+<div class="big-word">3 × 2 = 6</div>
+<p class="punch">classes. Une règle de plus : <mark>12</mark>.</p>
 
 </div>
 </div>
+
+<!--
+La Cabine-Portail : portée limitée à 100 ans comme la Cabine, 2 chronitons par année comme le Portail.
+
+- Java n'a pas d'héritage multiple : on copie une des deux règles.
+- 3 règles de coût × 2 règles de portée = 6 classes. Ajoutez la règle « années bissextiles » : 12.
+- L'héritage fige des combinaisons. Ici, ce qui varie, ce sont des règles indépendantes.
+-->
 
 ---
 
@@ -253,9 +284,6 @@ classDiagram
 <div>
 
 ```java
-public interface CostRule { int cost(int years); }
-public interface RangeRule { void check(int years); }
-
 public final class TimeMachine {
     private final String name;
     private final CostRule costRule;
@@ -266,14 +294,15 @@ public final class TimeMachine {
     }
 }
 
-var cabinPortal = new TimeMachine("Cabine-Portail",
+var cabinPortal = new TimeMachine(
+        "Cabine-Portail",
         new PerYear(2), new MaxRange(100));
 ```
 
 </div>
 <div>
 
-```mermaid {scale: 0.75}
+```mermaid {scale: 0.8}
 classDiagram
     class TimeMachine
     class CostRule {
@@ -295,9 +324,13 @@ classDiagram
 </div>
 </div>
 
-Une nouvelle combinaison = **un nouvel assemblage**, pas une nouvelle classe.
-
 <!--
+CostRule et RangeRule sont deux interfaces à une méthode :
+  public interface CostRule { int cost(int years); }
+  public interface RangeRule { void check(int years); }
+
+Une nouvelle combinaison = un nouvel assemblage, pas une nouvelle classe.
+
 Nuance de crafter : pour 3 machines, l'héritage du corrigé est parfaitement raisonnable.
 La composition devient rentable quand les variations se combinent. Ne pas sur-concevoir.
 C'est aussi un avant-goût du pattern Strategy (partie 5).
@@ -307,14 +340,23 @@ C'est aussi un avant-goût du pattern Strategy (partie 5).
 
 <span class="kicker">Concepts · En résumé</span>
 
-# Les 4 piliers, en une phrase chacun
+# Les 4 piliers
 
-| Pilier | En une phrase | Dans ChronoTours |
-| --- | --- | --- |
-| **Encapsulation** | L'objet protège ses règles et son état | Pas de `setChronitons()` |
-| **Abstraction** | On manipule un concept, pas ses détails | Le voyageur ne connaît que `TimeMachine` |
-| **Polymorphisme** | Un même appel, un comportement par type | `machine.cost(years)` |
-| **Héritage ou composition** | « Est un » stable → héritage. Variations qui se combinent → composition | `Cabin extends TimeMachine` · `CostRule` |
+<div class="icon-cards c4">
+<div class="icon-card"><ph-lock-key-duotone /><span class="t">Encapsulation</span><span class="d">pas de <code>setChronitons()</code></span></div>
+<div class="icon-card"><ph-mask-happy-duotone /><span class="t">Abstraction</span><span class="d">on ne connaît que <code>TimeMachine</code></span></div>
+<div class="icon-card"><ph-shapes-duotone /><span class="t">Polymorphisme</span><span class="d"><code>machine.cost(years)</code></span></div>
+<div class="icon-card is-key"><ph-puzzle-piece-duotone /><span class="t">Composer</span><span class="d">plutôt qu'hériter, quand ça se combine</span></div>
+</div>
+
+<!--
+Une phrase chacun :
+- Encapsulation : l'objet protège ses règles et son état.
+- Abstraction : on manipule un concept, pas ses détails.
+- Polymorphisme : un même appel, un comportement par type.
+- Héritage ou composition : « est un » stable → héritage. Variations qui se combinent → composition
+  (Cabin extends TimeMachine, ou CostRule).
+-->
 
 ---
 
@@ -322,13 +364,14 @@ C'est aussi un avant-goût du pattern Strategy (partie 5).
 
 # À vous
 
-<div class="box box--accent mt-6">
-<p>Complétez : <strong>« Une classe doit avoir… »</strong></p>
-</div>
+<p class="punch">« Une classe doit avoir… »</p>
 
-<p class="lead mt-8">Et revenons à la question du début : une classe avec seulement des getters et des setters, est-ce de l'objet ?</p>
+<p class="punch" style="color:var(--muted)">Que des getters et des setters : de l'objet ?</p>
 
 <!--
+Faire compléter la phrase par plusieurs étudiants.
+Puis revenir à la question du début.
+
 Réponse attendue : non. C'est une structure de données. Un objet a un comportement et protège ses invariants
 (Tell, don't ask). C'est ce qu'on appelle un modèle anémique quand tout le modèle est fait comme ça.
 -->

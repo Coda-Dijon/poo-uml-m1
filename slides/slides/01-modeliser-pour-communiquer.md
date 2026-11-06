@@ -14,9 +14,10 @@ Pourquoi dessiner avant de coder, et pourquoi pas trop.
 
 # Le malentendu qui vous a coûté cher
 
-> Racontez la dernière fois qu'un **malentendu** entre devs, ou avec le métier, vous a fait perdre du temps.
->
-> Qu'est-ce qui aurait pu l'éviter ?
+<div class="hero-icon">
+<ph-chat-centered-slash-duotone />
+<p>La dernière fois qu'un <mark>malentendu</mark> vous a fait perdre du temps ?</p>
+</div>
 
 <div class="tags">
   <span>1 min seul</span>
@@ -25,6 +26,11 @@ Pourquoi dessiner avant de coder, et pourquoi pas trop.
 </div>
 
 <!--
+Consigne : racontez la dernière fois qu'un malentendu entre devs, ou avec le métier, vous a fait perdre du temps.
+Qu'est-ce qui aurait pu l'éviter ?
+
+1 min seul, 2 min en binôme, 2 min en commun.
+
 Faire ressortir : vocabulaire différent pour la même chose, hypothèses implicites,
 "je pensais que c'était évident". Noter les mots au tableau, on y reviendra.
 -->
@@ -35,14 +41,28 @@ Faire ressortir : vocabulaire différent pour la même chose, hypothèses implic
 
 # Quiz de positionnement
 
-1. Un diagramme UML doit-il décrire **toutes** les classes du système ?
-2. Que signifie un **losange plein** entre `A` et `B` ?
-3. Pour ajouter un nouveau type de billet **sans modifier** le code existant, sur quel pilier objet vous appuyez-vous ?
-4. Quelle différence entre une **classe abstraite** et une **interface** ?
-5. À quoi sert un **diagramme de séquence** ?
-6. « Préférer la **composition** à l'héritage » : ça veut dire quoi ?
+<div class="icon-cards c3 compact">
+<div class="icon-card"><span class="t">1 · Toutes les classes ?</span></div>
+<div class="icon-card"><span class="t">2 · Le losange plein ◆</span></div>
+<div class="icon-card"><span class="t">3 · Ajouter sans modifier</span></div>
+<div class="icon-card"><span class="t">4 · Abstraite ou interface ?</span></div>
+<div class="icon-card"><span class="t">5 · À quoi sert la séquence ?</span></div>
+<div class="icon-card"><span class="t">6 · Composition > héritage ?</span></div>
+</div>
 
-<p class="lead mt-6">Notez vos réponses. On les corrige ensemble à la fin de la partie 6.</p>
+<p class="lead mt-6">Réponses à la fin de la partie 6.</p>
+
+<!--
+Lire les questions à voix haute, les étudiants notent leurs réponses sur papier.
+1. Un diagramme UML doit-il décrire toutes les classes du système ?
+2. Que signifie un losange plein entre A et B ?
+3. Pour ajouter un nouveau type de billet sans modifier le code existant, sur quel pilier objet vous appuyez-vous ?
+4. Quelle différence entre une classe abstraite et une interface ?
+5. À quoi sert un diagramme de séquence ?
+6. « Préférer la composition à l'héritage » : ça veut dire quoi ?
+
+On corrige ensemble à la fin de la partie 6 (slide "Les réponses").
+-->
 
 ---
 
@@ -50,28 +70,10 @@ Faire ressortir : vocabulaire différent pour la même chose, hypothèses implic
 
 # Pourquoi modéliser ?
 
-<div class="grid grid-cols-3 gap-6 mt-6">
-<div class="box">
-
-### Réfléchir
-
-Un dessin coûte 5 minutes. Un mauvais découpage coûte des semaines de refactoring.
-
-</div>
-<div class="box">
-
-### Communiquer
-
-Le code dit **comment**. Le modèle dit **qui fait quoi** et **pourquoi**, à des gens qui ne liront pas 40 fichiers.
-
-</div>
-<div class="box">
-
-### Décider
-
-Comparer 2 options sur un tableau blanc, avant d'en avoir codé une seule.
-
-</div>
+<div class="icon-cards c3">
+<div class="icon-card"><ph-brain-duotone /><span class="t">Réfléchir</span><span class="d">5 min de dessin contre des semaines de refactoring</span></div>
+<div class="icon-card"><ph-users-three-duotone /><span class="t">Communiquer</span><span class="d">qui fait quoi, et pourquoi</span></div>
+<div class="icon-card"><ph-signpost-duotone /><span class="t">Décider</span><span class="d">comparer avant de coder</span></div>
 </div>
 
 <blockquote class="quote mt-10">
@@ -80,6 +82,10 @@ Comparer 2 options sur un tableau blanc, avant d'en avoir codé une seule.
 </blockquote>
 
 <!--
+- Réfléchir : un dessin coûte 5 minutes. Un mauvais découpage coûte des semaines de refactoring.
+- Communiquer : le code dit comment. Le modèle dit qui fait quoi et pourquoi, à des gens qui ne liront pas 40 fichiers.
+- Décider : comparer 2 options sur un tableau blanc, avant d'en avoir codé une seule.
+
 Un modèle est une simplification volontaire. Sa valeur se mesure à la qualité de la conversation qu'il provoque,
 pas à son exhaustivité.
 -->
@@ -90,15 +96,21 @@ pas à son exhaustivité.
 
 # 3 façons d'utiliser UML
 
-| Mode | Pour quoi faire | Ce que ça donne |
-| --- | --- | --- |
-| **Esquisse** | Explorer, discuter, expliquer | Quelques classes, au tableau, jetables |
-| **Plan détaillé** | Spécifier avant qu'une autre équipe code | Des centaines de classes, vite périmées |
-| **Langage de programmation** | Générer le code depuis le modèle (MDA) | Promesse des années 2000, peu tenue |
+<div class="icon-cards c3">
+<div class="icon-card is-key"><ph-pencil-simple-line-duotone /><span class="t">Esquisse</span><span class="d">au tableau, jetable</span></div>
+<div class="icon-card is-dashed"><ph-blueprint-duotone /><span class="t">Plan détaillé</span><span class="d">exhaustif, vite périmé</span></div>
+<div class="icon-card is-dashed"><ph-gear-six-duotone /><span class="t">Langage</span><span class="d">génère le code, promesse peu tenue</span></div>
+</div>
 
-<p class="lead mt-8">Dans ce cours, on vise <mark>l'esquisse</mark> : juste assez de modèle pour se comprendre et décider.</p>
+<p class="punch">Ici, on vise <mark>l'esquisse</mark>.</p>
 
 <!--
+- Esquisse : explorer, discuter, expliquer. Quelques classes, au tableau, jetables.
+- Plan détaillé : spécifier avant qu'une autre équipe code. Des centaines de classes, vite périmées.
+- Langage de programmation : générer le code depuis le modèle (MDA). Promesse des années 2000, peu tenue.
+
+Dans ce cours : juste assez de modèle pour se comprendre et décider.
+
 Anecdote type : le classeur de diagrammes UML exhaustifs produit en début de projet, jamais relu,
 faux au bout de 3 sprints. Le diagramme qui a vraiment servi, c'est celui dessiné en 5 minutes
 pendant une discussion, puis pris en photo.
@@ -110,26 +122,20 @@ pendant une discussion, puis pris en photo.
 
 # UML, c'est 14 diagrammes. On en garde 2 (et demi).
 
-<div class="grid grid-cols-2 gap-8 mt-4">
-<div class="box box--accent">
-
-### Ce qu'on pratique
-
-- **Diagramme de classes** : la structure, qui sait quoi
-- **Diagramme de séquence** : la dynamique, qui appelle qui
-- *Diagramme d'états* : le cycle de vie d'un objet (CinéCoda)
-
-</div>
-<div class="box">
-
-### Ce qu'on laisse de côté
-
-Cas d'utilisation, activités, composants, déploiement, objets, paquetages, communication, temps, structure composite, profils, vue d'ensemble des interactions…
-
-</div>
+<div class="icon-cards c3">
+<div class="icon-card is-key"><ph-tree-structure-duotone /><span class="t">Classes</span><span class="d">la structure : qui sait quoi</span></div>
+<div class="icon-card is-key"><ph-arrows-left-right-duotone /><span class="t">Séquence</span><span class="d">la dynamique : qui appelle qui</span></div>
+<div class="icon-card is-dashed"><ph-traffic-signal-duotone /><span class="t">États</span><span class="d">le cycle de vie, pour CinéCoda</span></div>
 </div>
 
-<p class="mt-6">Et on les écrit en <strong>Mermaid</strong> : du texte, versionné à côté du code, relu en code review.</p>
+<!--
+Ce qu'on laisse de côté : cas d'utilisation, activités, composants, déploiement, objets, paquetages,
+communication, temps, structure composite, profils, vue d'ensemble des interactions…
+
+Ils ont leur utilité, mais dans la vie d'un dev, ce sont les classes et les séquences qu'on dessine
+le plus souvent au tableau. Le diagramme d'états est "le demi" : utile dès qu'un objet a un cycle de vie
+(une séance CinéCoda : planifiée, ouverte, complète, annulée…).
+-->
 
 ---
 
@@ -174,7 +180,13 @@ classDiagram
 </div>
 </div>
 
-<div class="source">Éditeur en ligne : mermaid.live · Rendu natif dans GitHub, GitLab, IntelliJ, VS Code.</div>
+<div class="source">mermaid.live · rendu natif dans GitHub, GitLab, IntelliJ, VS Code</div>
+
+<!--
+Pourquoi Mermaid : du texte, versionné à côté du code, relu en code review, diffable.
+Pas d'outil propriétaire, pas de fichier binaire qui périme dans un coin du Drive.
+Faire ouvrir mermaid.live maintenant : ils en auront besoin dans 2 minutes.
+-->
 
 ---
 
@@ -182,16 +194,21 @@ classDiagram
 
 # Le téléphone arabe du modèle
 
-<span class="timer">15 min</span>
-
-1. Chaque binôme reçoit un **besoin** de quelques lignes (A ou B). *5 min*
-2. Vous le **dessinez** en diagramme de classes. Aucun texte en dehors du diagramme. *5 min*
-3. Vous passez **seulement le dessin** à un binôme qui a l'autre besoin. Il **réécrit le besoin** à partir du dessin. *3 min*
-4. On compare le besoin réécrit et l'original. *2 min*
-
-<p class="lead mt-6">Qu'est-ce que le dessin a perdu ? Qu'est-ce qu'il a ajouté ?</p>
+<div class="steps">
+<div><span class="n">5 min</span><ph-pencil-simple-line-duotone /><span class="t">Dessiner</span><span class="d">votre besoin, sans texte</span></div>
+<div><span class="n">→</span><ph-swap-duotone /><span class="t">Échanger</span><span class="d">seulement le dessin</span></div>
+<div><span class="n">3 min</span><ph-note-pencil-duotone /><span class="t">Réécrire</span><span class="d">le besoin de l'autre</span></div>
+<div class="is-key"><span class="n">2 min</span><ph-magnifying-glass-duotone /><span class="t">Comparer</span><span class="d">perdu ? ajouté ?</span></div>
+</div>
 
 <!--
+Déroulé :
+1. Chaque binôme reçoit un besoin de quelques lignes (A ou B), le lit (5 min en tout avec le dessin).
+2. Il le dessine en diagramme de classes. Aucun texte en dehors du diagramme.
+3. Il passe seulement le dessin à un binôme qui a l'autre besoin. Celui-ci réécrit le besoin à partir du dessin. 3 min.
+4. On compare le besoin réécrit et l'original. 2 min.
+Question : qu'est-ce que le dessin a perdu ? Qu'est-ce qu'il a ajouté ?
+
 Besoin A, la Guilde des aventuriers :
 "Une guilde accepte des quêtes. Chaque quête a une récompense en pièces d'or et un niveau requis.
 Un aventurier ne peut accepter une quête que si son niveau est suffisant, et au plus 2 quêtes à la fois.
@@ -214,25 +231,18 @@ Conclusion attendue : un diagramme ne remplace pas la conversation, il la soutie
 
 # Ce qu'un diagramme dit, et ce qu'il tait
 
-<div class="grid grid-cols-2 gap-8 mt-4">
-<div class="box">
-
-### Il montre bien
-
-- les concepts et leur nom
-- qui connaît qui
-- combien (multiplicités)
-
-</div>
-<div class="box">
-
-### Il montre mal
-
-- les règles métier
-- les intentions
-- ce qui a été écarté, et pourquoi
-
-</div>
+<div class="versus">
+<div class="icon-card is-key"><ph-eye-duotone /><span class="t">Il montre</span><span class="d">les concepts · qui connaît qui · combien</span></div>
+<span class="vs">≠</span>
+<div class="icon-card is-dashed"><ph-eye-slash-duotone /><span class="t">Il tait</span><span class="d">les règles · les intentions · ce qui a été écarté</span></div>
 </div>
 
-<p class="lead mt-8">Complétez la phrase : <mark>« Un bon diagramme, c'est un diagramme qui… »</mark></p>
+<p class="punch">« Un bon diagramme, c'est un diagramme qui… »</p>
+
+<!--
+Il montre bien : les concepts et leur nom, qui connaît qui, combien (multiplicités).
+Il montre mal : les règles métier, les intentions, ce qui a été écarté et pourquoi.
+
+Faire compléter la phrase par 3 ou 4 étudiants. Réponses typiques : "…provoque la bonne discussion",
+"…tient sur un tableau", "…se lit sans légende".
+-->

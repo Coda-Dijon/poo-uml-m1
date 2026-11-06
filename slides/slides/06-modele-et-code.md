@@ -17,7 +17,7 @@ Un diagramme qui ne ressemble plus au code ment.
 <div class="grid grid-cols-2 gap-8">
 <div>
 
-```mermaid {scale: 0.8}
+```mermaid {scale: 0.85}
 classDiagram
     class Pension {
         -List~Enclos~ enclos
@@ -36,9 +36,12 @@ classDiagram
 
 ```java
 public class Pension {
-    public List<Enclos> enclos = new ArrayList<>();
+    public List<Enclos> enclos =
+            new ArrayList<>();
 
-    public void accueillir(Dragon dragon) { ... }
+    public void accueillir(Dragon dragon) {
+        ...
+    }
 }
 
 public class Enclos {
@@ -67,49 +70,66 @@ Question : lequel a raison, le diagramme ou le code ?
 
 # La table de traduction
 
-| Sur le diagramme | En Java |
+| Diagramme | Java |
 | --- | --- |
-| `-` / `+` / `~` | `private` / `public` / sans modificateur (package) |
-| `A --> "1" B` | `private final B b;`, non nul, reçu au constructeur |
-| `A --> "0..1" B` | attribut nullable, exposé en `Optional<B>` |
-| `A --> "0..*" B` | `List<B>` interne, renvoyée en `List.copyOf(...)` |
-| `A ..> B` | `B` en paramètre ou en variable locale, **pas** d'attribut |
-| `A *-- B` | `A` **crée** ses `B`, constructeur de `B` package-private |
-| `<<interface>>` / `<<abstract>>` | `interface` / `abstract class` |
-| `<<enumeration>>` / `<<record>>` | `enum` / `record` |
+| `A --> "1" B` | `private final B b;` |
+| `A --> "0..1" B` | `Optional<B>` en retour |
+| `A --> "0..*" B` | `List.copyOf(...)` en retour |
+| `A ..> B` | paramètre, **pas** d'attribut |
+| `A *-- B` | `A` crée ses `B` |
+| `<<record>>` `<<enumeration>>` | `record` `enum` |
+
+<!--
+Version complète :
+- `-` / `+` / `~` : private / public / sans modificateur (package)
+- association de multiplicité 1 : `private final B b;`, non nul, reçu au constructeur
+- association 0..1 : attribut nullable, exposé en `Optional<B>`
+- association 0..* : `List<B>` interne, renvoyée en `List.copyOf(...)`
+- dépendance (pointillés) : B en paramètre ou en variable locale, pas d'attribut
+- composition (losange plein) : A crée ses B, constructeur de B package-private
+- `<<interface>>` / `<<abstract>>` : `interface` / `abstract class`
+- `<<enumeration>>` / `<<record>>` : `enum` / `record`
+-->
 
 ---
 
 <span class="kicker">Concepts · Generate Code from Usage</span>
 
-# Écrire le code qui utilise, avant le code utilisé
+# Le code qui utilise, avant le code utilisé
 
-<div class="grid grid-cols-2 gap-8">
+<div class="grid grid-cols-[3fr_2fr] gap-8">
 <div>
 
 ```java
-// Main.java, écrit en premier,
+// Main.java, écrit en premier :
 // les classes n'existent pas encore
 var bureau = new Bureau("Bureau central", 3, 1);
-var miroir = Dimension.instable("Dimension Miroir", 7);
-var casier = bureau.deposer("Parapluie inversé",
-        miroir, J1);
+var miroir = Dimension.instable("Miroir", 7);
+var casier = bureau.deposer(
+        "Parapluie inversé", miroir, J1);
 log.info("→ casier " + casier.numero());
-log.info(bureau.casiersLibres(J1) + " casiers libres");
 ```
 
 </div>
 <div>
 
-1. Écrire `Main` d'après le **scénario** et le **diagramme**.
-2. Laisser l'IDE **générer** les classes et les méthodes manquantes (`Alt + Entrée`, `Ctrl + .`).
-3. Ça compile, le test d'acceptance est **rouge**.
-4. Implémenter jusqu'au **vert**.
+<div class="steps" style="flex-direction:column;margin-top:0">
+<div style="border-left:4px solid var(--line);min-height:0"><span class="t"><ph-pencil-simple-line-duotone /> Écrire l'usage</span></div>
+<div style="border-left:4px solid var(--line);border-top:none;min-height:0"><span class="t"><ph-magic-wand-duotone /> Générer</span></div>
+<div class="is-key" style="border-left:4px solid var(--line);border-top:none;min-height:0"><span class="t"><ph-check-circle-duotone /> Rouge → vert</span></div>
+</div>
 
 </div>
 </div>
 
-<p class="lead mt-6">Le diagramme dit <strong>quoi</strong>. L'usage force à décider <mark>comment on l'appelle</mark>.</p>
+<!--
+1. Écrire Main d'après le scénario et le diagramme.
+2. Laisser l'IDE générer les classes et les méthodes manquantes (Alt + Entrée dans IntelliJ, Ctrl + . dans VS Code).
+3. Ça compile, le test d'acceptance est rouge.
+4. Implémenter jusqu'au vert.
+
+Le diagramme dit quoi. L'usage force à décider comment on l'appelle.
+-->
 
 ---
 
@@ -117,30 +137,28 @@ log.info(bureau.casiersLibres(J1) + " casiers libres");
 
 # Rétro-modéliser, c'est choisir
 
-<div class="grid grid-cols-2 gap-8 mt-2">
-<div class="box">
-
-### Ce que génère un outil
-
-IntelliJ, générateurs PlantUML… : **toutes** les classes, **tous** les attributs, **tous** les getters. Exact, et illisible.
-
-</div>
-<div class="box box--accent">
-
-### Ce que vous dessinez
-
-Une **question** (« le domaine dépend-il de Spring ? »), et seulement ce qui y répond.
-
-</div>
+<div class="versus">
+<div class="icon-card is-dashed"><ph-robot-duotone /><span class="t">L'outil</span><span class="d">tout, exact, illisible</span></div>
+<span class="vs">≠</span>
+<div class="icon-card is-key"><ph-question-duotone /><span class="t">Vous</span><span class="d">une question, et ce qui y répond</span></div>
 </div>
 
-<div class="mt-6">
-
-1. **Packages d'abord** : qui dépend de qui ? (les `import`)
-2. **Puis les classes** d'un package : les relations et les méthodes métier
-3. **Puis l'analyse** : SOLID, règle de dépendance, encapsulation
-
+<div class="steps" style="margin-top:28px">
+<div><span class="n">1</span><span class="t">Packages</span></div>
+<div><span class="n">2</span><span class="t">Classes</span></div>
+<div class="is-key"><span class="n">3</span><span class="t">Analyse</span></div>
 </div>
+
+<!--
+Ce que génère un outil (IntelliJ, générateurs PlantUML…) : toutes les classes, tous les attributs, tous les getters.
+Exact, et illisible.
+Ce que vous dessinez : une question (« le domaine dépend-il de Spring ? »), et seulement ce qui y répond.
+
+La démarche :
+1. Packages d'abord : qui dépend de qui ? (les import)
+2. Puis les classes d'un package : les relations et les méthodes métier
+3. Puis l'analyse : SOLID, règle de dépendance, encapsulation
+-->
 
 ---
 
@@ -148,9 +166,11 @@ Une **question** (« le domaine dépend-il de Spring ? »), et seulement ce qui 
 
 # Un diagramme vivant
 
-- **Diagram as code** : le `.md` Mermaid vit **à côté** du code et change dans la **même** pull request.
-- **Peu de diagrammes, bien choisis** : moins il y en a, plus ils restent vrais.
-- **Fitness functions** : un test qui fait **échouer le build** si le code s'éloigne de l'architecture voulue.
+<div class="icon-cards c3" style="margin-top:12px">
+<div class="icon-card"><ph-file-code-duotone /><span class="t">Diagram as code</span><span class="d">même pull request</span></div>
+<div class="icon-card"><ph-funnel-duotone /><span class="t">Peu de diagrammes</span><span class="d">donc toujours vrais</span></div>
+<div class="icon-card is-key"><ph-heartbeat-duotone /><span class="t">Fitness functions</span><span class="d">le build casse</span></div>
+</div>
 
 ```java
 @ArchTest
@@ -162,16 +182,23 @@ static final ArchRule le_coeur_ignore_les_frameworks = noClasses()
 
 <div class="source">ChronoTours hexagonal · HexagonalArchitectureTest, avec ArchUnit</div>
 
+<!--
+- Diagram as code : le .md Mermaid vit à côté du code et change dans la même pull request.
+- Peu de diagrammes, bien choisis : moins il y en a, plus ils restent vrais.
+- Fitness functions : un test qui fait échouer le build si le code s'éloigne de l'architecture voulue.
+  Ici avec ArchUnit : le domaine et l'application n'ont pas le droit de dépendre de Spring, Jakarta ou MapStruct.
+-->
+
 ---
 
 <span class="kicker">Pratique A · 20 min · en binôme · exercices/06-dragon-pension</span>
 
-# Du diagramme au code : Dragon Pension
+# Dragon Pension
 
-<div class="grid grid-cols-2 gap-6">
+<div class="grid grid-cols-[3fr_2fr] gap-6">
 <div>
 
-```mermaid {scale: 0.5}
+```mermaid {scale: 0.55}
 classDiagram
     class Pension {
         -String nom
@@ -211,20 +238,28 @@ classDiagram
 </div>
 <div>
 
-<span class="timer">15 min de code · 5 min de relecture</span>
+<div class="hero-icon" style="margin-top:0;flex-direction:column;align-items:flex-start;gap:16px">
+<ph-fire-duotone />
+<p>Traduisez, <mark>fidèlement</mark>.</p>
+</div>
 
-1. Traduisez ce diagramme en Java, **fidèlement**.
-2. Échangez avec un binôme : il vérifie chaque flèche et chaque multiplicité avec la **table de traduction**.
-
-<p class="mt-4">Pièges : la composition, le <code>0..1</code>, la dépendance du soigneur, les listes renvoyées.</p>
+<div class="tags">
+  <span>15 min code</span>
+  <span>5 min relecture</span>
+</div>
 
 </div>
 </div>
 
 <!--
+1. Traduisez ce diagramme en Java, fidèlement. 15 min.
+2. Échangez avec un binôme : il vérifie chaque flèche et chaque multiplicité avec la table de traduction. 5 min.
+
+Pièges : la composition, le 0..1, la dépendance du soigneur, les listes renvoyées.
+
 Points de contrôle :
 - Enclos a un constructeur package-private, seule Pension.construireEnclos() le crée
-- occupant() renvoie Optional<Dragon>, l'attribut interne est nullable
+- occupant() renvoie `Optional<Dragon>`, l'attribut interne est nullable
 - Soigneur n'a pas d'attribut Dragon ni Soin : soigner(Dragon, Soin) en paramètres
 - enclosLibres() renvoie une liste non modifiable
 -->
@@ -235,18 +270,24 @@ Points de contrôle :
 
 # Du code au diagramme : ChronoTours hexagonal
 
-<span class="timer">40 min · binôme</span>
-
-1. **Diagramme de packages** : `domain`, `application`, `infrastructure.*`, et le **sens** des dépendances. *10 min*
-2. **Diagramme de classes** du `domain` et de l'`application` : relations, multiplicités, méthodes métier. *15 min*
-3. **Analyse du design** *15 min* :
-   - la règle « les dépendances pointent vers le domaine » est-elle respectée ?
-   - pourquoi un `TimeTravellerSnapshot` ? Qu'est-ce qu'il protège ?
-   - `TravellerRepository` : quel principe SOLID ? Qui l'implémente, où ?
-   - `TimeMachineType` : quel pattern ?
-   - qu'est-ce que ce design rend **facile** ? **coûteux** ?
+<div class="steps">
+<div><span class="n">10 min</span><ph-package-duotone /><span class="t">Packages</span><span class="d">le sens des dépendances</span></div>
+<div><span class="n">15 min</span><ph-tree-structure-duotone /><span class="t">Classes</span><span class="d"><code>domain</code> et <code>application</code></span></div>
+<div class="is-key"><span class="n">15 min</span><ph-magnifying-glass-duotone /><span class="t">Analyse</span><span class="d">facile ? coûteux ?</span></div>
+</div>
 
 <div class="source">Code : github.com/Coda-Dijon/modelisation-poo · branche correction · 01-chronotours/java/src/main/java/chrono</div>
+
+<!--
+1. Diagramme de packages : domain, application, infrastructure.*, et le sens des dépendances. 10 min
+2. Diagramme de classes du domain et de l'application : relations, multiplicités, méthodes métier. 15 min
+3. Analyse du design. 15 min
+   - la règle « les dépendances pointent vers le domaine » est-elle respectée ?
+   - pourquoi un TimeTravellerSnapshot ? Qu'est-ce qu'il protège ?
+   - TravellerRepository : quel principe SOLID ? Qui l'implémente, où ?
+   - TimeMachineType : quel pattern ?
+   - qu'est-ce que ce design rend facile ? coûteux ?
+-->
 
 ---
 
@@ -254,7 +295,7 @@ Points de contrôle :
 
 # Les dépendances pointent vers le centre
 
-```mermaid {scale: 0.85}
+```mermaid {scale: 1.2}
 flowchart LR
     web["infrastructure.web<br/>JumpController, ApiExceptionHandler"]
     persistence["infrastructure.persistence<br/>JpaTravellerRepository, TravellerEntity"]
@@ -292,11 +333,19 @@ part: Conclusion du module
 
 # Dans vos mots
 
-Avant de regarder le résumé, notez :
+<div class="icon-cards c3">
+<div class="icon-card"><ph-star-duotone /><span class="t">1 chose</span><span class="d">que vous retenez</span></div>
+<div class="icon-card"><ph-map-pin-duotone /><span class="t">1 situation</span><span class="d">où l'appliquer</span></div>
+<div class="icon-card is-key"><ph-question-duotone /><span class="t">1 question</span><span class="d">qu'il vous reste</span></div>
+</div>
 
-1. La chose la plus importante que vous retenez
-2. Une situation concrète où vous allez l'appliquer
-3. Une question qu'il vous reste
+<!--
+Avant de regarder le résumé, chacun note sur papier :
+1. La chose la plus importante qu'il retient
+2. Une situation concrète où il va l'appliquer
+3. Une question qu'il lui reste
+Recueillir les questions restantes : elles servent de FAQ avant l'évaluation.
+-->
 
 ---
 
@@ -304,14 +353,23 @@ Avant de regarder le résumé, notez :
 
 # Les réponses
 
-| # | Question | Réponse |
-| --- | --- | --- |
-| 1 | Un diagramme doit-il décrire toutes les classes ? | **Non.** Seulement ce qui sert la discussion (mode esquisse) |
-| 2 | Losange plein entre `A` et `B` ? | **Composition** : `B` n'existe pas sans `A` |
-| 3 | Nouveau type de billet sans modifier le code ? | **Polymorphisme**, au service de l'OCP |
-| 4 | Classe abstraite ou interface ? | Abstraite : **état commun** + comportement imposé. Interface : **contrat** seul |
-| 5 | À quoi sert un diagramme de séquence ? | Montrer **qui appelle qui**, dans quel ordre, pour **un** scénario |
-| 6 | Composition plutôt qu'héritage ? | Hériter pour un « est un » stable, **composer** des variations qui se combinent |
+| # | Réponse |
+| --- | --- |
+| 1 | **Non** : ce qui sert la discussion |
+| 2 | **Composition** : `B` n'existe pas sans `A` |
+| 3 | **Polymorphisme**, au service de l'OCP |
+| 4 | Abstraite : **état commun**. Interface : **contrat** |
+| 5 | **Qui appelle qui**, pour **un** scénario |
+| 6 | **Composer** les variations qui se combinent |
+
+<!--
+1. Un diagramme doit-il décrire toutes les classes ? Non. Seulement ce qui sert la discussion (mode esquisse).
+2. Losange plein entre A et B ? Composition : B n'existe pas sans A.
+3. Nouveau type de billet sans modifier le code ? Polymorphisme, au service de l'OCP.
+4. Classe abstraite ou interface ? Abstraite : état commun + comportement imposé. Interface : contrat seul.
+5. À quoi sert un diagramme de séquence ? Montrer qui appelle qui, dans quel ordre, pour un scénario.
+6. Composition plutôt qu'héritage ? Hériter pour un « est un » stable, composer des variations qui se combinent.
+-->
 
 ---
 
@@ -352,15 +410,24 @@ mindmap
 
 # Ressources
 
-- **UML Distilled**, Martin Fowler : le petit livre qui suffit pour UML
-- **Applying UML and Patterns**, Craig Larman : les responsabilités et GRASP
-- **Head First Design Patterns**, Freeman et Robson : les patterns, en douceur
-- **Refactoring**, Martin Fowler : faire évoluer un modèle par petits pas
-- **Domain-Driven Design**, Eric Evans : l'Ubiquitous Language et la modélisation métier
-- **refactoring.guru** : patterns et code smells illustrés
-- **mermaid.js.org** : la syntaxe de tous les diagrammes
+<div class="icon-cards c3">
+<div class="icon-card"><ph-book-duotone /><span class="t">UML Distilled</span><span class="d">Martin Fowler</span></div>
+<div class="icon-card"><ph-book-duotone /><span class="t">Applying UML and Patterns</span><span class="d">Craig Larman</span></div>
+<div class="icon-card"><ph-book-duotone /><span class="t">Head First Design Patterns</span><span class="d">Freeman, Robson</span></div>
+<div class="icon-card"><ph-book-duotone /><span class="t">Refactoring</span><span class="d">Martin Fowler</span></div>
+<div class="icon-card"><ph-book-duotone /><span class="t">Domain-Driven Design</span><span class="d">Eric Evans</span></div>
+<div class="icon-card is-key"><ph-globe-duotone /><span class="t">refactoring.guru</span><span class="d">mermaid.js.org</span></div>
+</div>
 
 <!--
+- UML Distilled, Martin Fowler : le petit livre qui suffit pour UML
+- Applying UML and Patterns, Craig Larman : les responsabilités et GRASP
+- Head First Design Patterns, Freeman et Robson : les patterns, en douceur
+- Refactoring, Martin Fowler : faire évoluer un modèle par petits pas
+- Domain-Driven Design, Eric Evans : l'Ubiquitous Language et la modélisation métier
+- refactoring.guru : patterns et code smells illustrés
+- mermaid.js.org : la syntaxe de tous les diagrammes
+
 Mot du crafter : le meilleur diagramme que vous dessinerez sera probablement fait au feutre,
 en 5 minutes, pendant une discussion avec un collègue, puis pris en photo.
 Le but n'est pas de faire de l'UML, c'est de penser ensemble avant de coder.

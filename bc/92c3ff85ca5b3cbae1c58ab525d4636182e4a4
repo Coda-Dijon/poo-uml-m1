@@ -1,0 +1,121 @@
+.github/workflows/slides.yml
+  s_c3cef38b402f40::t_7e6acd42c7633b 1-63
+.gitignore
+  s_c3cef38b402f40::t_913d56667e8fc7 1-22
+LICENSE
+  s_c3cef38b402f40::t_8b2b7b11527385 1-428
+exercices/03-objets-perdus/java/pom.xml
+  s_c3cef38b402f40::t_860201c56f6995 1-60
+exercices/03-objets-perdus/java/src/main/java/perdus/ConsoleLogger.java
+  s_c3cef38b402f40::t_d4c80cf8fe5afe 1-55
+exercices/03-objets-perdus/java/src/main/java/perdus/Main.java
+  s_c3cef38b402f40::t_f23708569e22aa 1-13
+exercices/03-objets-perdus/java/src/test/java/perdus/AcceptanceTest.java
+  s_c3cef38b402f40::t_77966d774d6dc7 1-14
+exercices/03-objets-perdus/java/src/test/java/perdus/AcceptanceTest.scenario_de_demonstration.approved.txt
+  s_c3cef38b402f40::t_a3d16ef3a9b746 1-31
+exercices/05-space-taxi/java/pom.xml
+  s_c3cef38b402f40::t_f2f4c3a6b282c0 1-60
+exercices/05-space-taxi/java/src/main/java/spacetaxi/CargoShip.java
+  s_c3cef38b402f40::t_b9d56ffcc6284a 1-32
+exercices/05-space-taxi/java/src/main/java/spacetaxi/GalacticBankClient.java
+  s_c3cef38b402f40::t_17a961a0c4edfd 1-14
+exercices/05-space-taxi/java/src/main/java/spacetaxi/HoloNotifier.java
+  s_c3cef38b402f40::t_95e86f1e9e8bdc 1-7
+exercices/05-space-taxi/java/src/main/java/spacetaxi/HyperWagon.java
+  s_c3cef38b402f40::t_b06cd5d695a767 1-27
+exercices/05-space-taxi/java/src/main/java/spacetaxi/Main.java
+  s_c3cef38b402f40::t_ed3a6783d44afb 1-68
+exercices/05-space-taxi/java/src/main/java/spacetaxi/Ride.java
+  s_c3cef38b402f40::t_da75ed96a4c444 1-20
+exercices/05-space-taxi/java/src/main/java/spacetaxi/RideService.java
+  s_c3cef38b402f40::t_8b88bb7dc17ea3 1-93
+exercices/05-space-taxi/java/src/main/java/spacetaxi/Shuttle.java
+  s_c3cef38b402f40::t_8fc26facd2c6fa 1-27
+exercices/05-space-taxi/java/src/main/java/spacetaxi/StarMap.java
+  s_c3cef38b402f40::t_1cecd8b9c22161 1-19
+exercices/05-space-taxi/java/src/main/java/spacetaxi/Taxi.java
+  s_c3cef38b402f40::t_c5fe87f149213a 1-15
+exercices/05-space-taxi/java/src/main/java/spacetaxi/Teleporter.java
+  s_c3cef38b402f40::t_52abeaf20ddf90 1-27
+exercices/05-space-taxi/java/src/main/java/spacetaxi/Vehicle.java
+  s_c3cef38b402f40::t_8ba454f81ad3d2 1-11
+exercices/05-space-taxi/java/src/test/java/spacetaxi/AcceptanceTest.java
+  s_c3cef38b402f40::t_a74c3f8444ca57 1-14
+exercices/05-space-taxi/java/src/test/java/spacetaxi/AcceptanceTest.scenario_de_demonstration.approved.txt
+  s_c3cef38b402f40::t_8d752e67430b96 1-33
+exercices/06-dragon-pension/java/pom.xml
+  s_c3cef38b402f40::t_d32043b4d93666 1-60
+exercices/06-dragon-pension/java/src/main/java/pension/package-info.java
+  s_c3cef38b402f40::t_756e40fb78bf90 1-4
+slides/package-lock.json
+  s_c3cef38b402f40::t_3518a524100775 1-9532
+slides/package.json
+  s_c3cef38b402f40::t_9b0c9b1185da87 1-18
+slides/public/cc-by-sa.svg
+  s_c3cef38b402f40::t_f52e3ec8a85106 1-199
+slides/setup/mermaid.ts
+  s_c3cef38b402f40::t_537d6ebe46421f 1-15
+slides/slides.md
+  s_c3cef38b402f40::t_184f477b56a253 1-56
+slides/slides/02-piliers-objet.md
+  s_c3cef38b402f40::t_aa8eb79834b131 1-334
+slides/slides/03-diagramme-de-classes.md
+  s_c3cef38b402f40::t_1f984e43acec29 1-269
+slides/slides/04-diagramme-de-sequence.md
+  s_c3cef38b402f40::t_27adb4eafb8258 1-295
+slides/slides/05-solid-et-patterns.md
+  s_c3cef38b402f40::t_7dd6bf5b66a292 1-355
+slides/slides/06-modele-et-code.md
+  s_c3cef38b402f40::t_0f7ae78d344122 1-367
+slides/theme/global-top.vue
+  s_c3cef38b402f40::t_f9ad93cf01d763 1-23
+slides/theme/layouts/center.vue
+  s_c3cef38b402f40::t_d53958964d23c4 1-11
+slides/theme/layouts/cover.vue
+  s_c3cef38b402f40::t_c0c77579202159 1-17
+slides/theme/layouts/default.vue
+  s_c3cef38b402f40::t_4f9f9ced6f4818 1-9
+slides/theme/layouts/section.vue
+  s_c3cef38b402f40::t_6f291a79600b8b 1-14
+slides/theme/layouts/statement.vue
+  s_c3cef38b402f40::t_a30a1cd1df74e3 1-12
+slides/theme/package.json
+  s_c3cef38b402f40::t_bf14b2f741014f 1-9
+slides/theme/styles/components.css
+  s_c3cef38b402f40::t_c0633462f4dc02 1-571
+slides/theme/styles/index.ts
+  s_c3cef38b402f40::t_aa5668766f7b1c 1-4
+slides/theme/styles/signal.css
+  s_c3cef38b402f40::t_eb29829edd3948 1-48
+README.md
+  s_c3cef38b402f40::t_ee7fc24a6f98a3 1-72
+exercices/03-objets-perdus/README.md
+  s_c3cef38b402f40::t_99625e1634486d 1-130
+exercices/05-space-taxi/README.md
+  s_c3cef38b402f40::t_b1323c547d3554 1-101
+exercices/06-dragon-pension/README.md
+  s_c3cef38b402f40::t_4ed887d5b46bac 1-78
+slides/slides/00-introduction.md
+  s_c3cef38b402f40::t_d6fc2da0d2b218 1-88
+slides/slides/01-modeliser-pour-communiquer.md
+  s_c3cef38b402f40::t_bcba7e0eafe34c 1-238
+slides/slides/07-evaluation-cinecoda.md
+  s_c3cef38b402f40::t_a8c211daa2eef4 1-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bc92c3ff85ca5b3cbae1c58ab525d4636182e4a4",
+  "prompts": {},
+  "sessions": {
+    "s_c3cef38b402f40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6827b6fb-9b13-409b-976b-bb2ce9ae49d8",
+        "model": "unknown"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}

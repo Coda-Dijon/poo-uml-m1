@@ -55,7 +55,7 @@ Un client qui croise son propre passé risque de **détruire l'univers**.
 
 <p class="mt-6"><strong>Aucune notion de POO n'est imposée.</strong> Modélisez comme il vous semble juste, et soyez prêts à défendre vos choix.</p>
 
-<div class="source">Énoncé : github.com/Coda-Dijon/modelisation-poo · branche main · 01-chronotours</div>
+<div class="source">Énoncé : poo-uml-m1 · exercices/02-chronotours</div>
 
 <!--
 Circuler, poser des questions plutôt que donner la solution :

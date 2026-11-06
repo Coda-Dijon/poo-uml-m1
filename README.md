@@ -21,12 +21,12 @@ Chaque partie suit les **4C** de Sharon Bowman (*Training From the Back of the R
 | Jour | # | Partie | Pratique | Durée |
 | --- | --- | --- | --- | --- |
 | 1 | 1 | Modéliser pour communiquer | Le téléphone arabe du modèle | 45 min |
-| 1 | 2 | Les piliers objet | [ChronoTours](https://github.com/Coda-Dijon/modelisation-poo/tree/main/01-chronotours) | 1h45 |
+| 1 | 2 | Les piliers objet | [ChronoTours](exercices/02-chronotours/README.md) | 1h45 |
 | 1 | 3 | Le diagramme de classes | [Le Bureau des Objets Perdus du Multivers](exercices/03-objets-perdus/README.md) | 2h |
 | 1 | 4 | Le diagramme de séquence | [ChronoTours hexagonal](https://github.com/Coda-Dijon/modelisation-poo/tree/correction/01-chronotours/java) | 1h45 |
 | 2 | 5 | SOLID et design patterns | [Space Taxi](exercices/05-space-taxi/README.md) | 2h |
 | 2 | 6 | Du modèle au code, et retour | [Dragon Pension](exercices/06-dragon-pension/README.md), ChronoTours hexagonal | 1h45 |
-| 2 | 7 | **Évaluation** | [CinéCoda](https://github.com/Coda-Dijon/modelisation-poo/tree/main/02-cinecoda) | 4h |
+| 2 | 7 | **Évaluation** | [CinéCoda](exercices/07-cinecoda/README.md) | 4h |
 
 ## Organisation du dépôt
 
@@ -37,12 +37,14 @@ slides/                     # le support de cours, avec Slidev
   theme/                    # thème Signal aux couleurs Coda
   setup/mermaid.ts          # rendu des diagrammes Mermaid
 exercices/
+  02-chronotours/           # énoncé + projet Maven de départ + test d'approbation
   03-objets-perdus/         # énoncé + projet Maven de départ + test d'approbation
   05-space-taxi/            # énoncé + code legacy + test d'approbation (vert)
   06-dragon-pension/        # énoncé + projet Maven vide
+  07-cinecoda/              # énoncé, barème + projet Maven de départ (évaluation)
 ```
 
-Les exercices ChronoTours et CinéCoda vivent dans le dépôt [modelisation-poo](https://github.com/Coda-Dijon/modelisation-poo) : énoncés et starters sur `main`, corrigés et version hexagonale de ChronoTours sur la branche `correction`.
+ChronoTours et CinéCoda viennent du dépôt [modelisation-poo](https://github.com/Coda-Dijon/modelisation-poo). Leurs énoncés et starters sont recopiés ici ; le corrigé de ChronoTours et sa version hexagonale (parties 4 et 6) sont sur la [branche `correction`](https://github.com/Coda-Dijon/modelisation-poo/tree/correction/01-chronotours).
 
 ## Lancer les slides
 
@@ -65,7 +67,7 @@ cd exercices/03-objets-perdus/java
 mvn test
 ```
 
-Le test d'acceptance exécute `Main` et compare sa sortie au fichier `*.approved.txt`. Rouge au départ pour les Objets Perdus, vert au départ pour Space Taxi (c'est le filet de sécurité du refactoring).
+Le test d'acceptance exécute `Main` et compare sa sortie au fichier `*.approved.txt`. Rouge au départ pour ChronoTours, les Objets Perdus et CinéCoda, vert au départ pour Space Taxi (c'est le filet de sécurité du refactoring).
 
 ## Licence
 

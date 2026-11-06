@@ -68,7 +68,7 @@ Chaque comportement métier (B1 à B11) est porté par **l'objet qui détient l'
 3. **Le code Java** du modèle
 4. **Un `Main`** qui rejoue le scénario de démonstration, refus compris, et un `mvn test` **vert**
 
-<div class="source">Énoncé complet : github.com/Coda-Dijon/modelisation-poo · dossier 02-cinecoda</div>
+<div class="source">Énoncé complet : poo-uml-m1 · exercices/07-cinecoda</div>
 
 ---
 
@@ -133,7 +133,7 @@ Un seul gros commit : **−3**.
 
 <p class="mt-4">Malus : projet qui ne compile pas (−4), <code>.approved.txt</code> ou <code>ConsoleLogger</code> modifié (−3), sortie « en dur » dans <code>Main</code> (−3), framework ou bibliothèque externe (−1).</p>
 
-<div class="source">Barème détaillé : 02-cinecoda/BAREME.md</div>
+<div class="source">Barème détaillé : poo-uml-m1 · exercices/07-cinecoda/BAREME.md</div>
 
 ---
 layout: statement

@@ -654,3 +654,27 @@ html.dark .slidev-note {
   background: #F1F1F1 !important; border: 1px solid #CCC;
   border-radius: 4px; padding: 1px 5px; font-weight: 500;
 }
+
+/* --- Éditeur intégré de Slidev (contenu et notes) : noir sur blanc.
+   Sans ça, il colore le Markdown avec le thème de code sombre (texte clair)
+   sur un fond gris clair, et devient illisible. --- */
+.overflow-hidden.rounded:has(> .cursor-text pre.shiki) {
+  background: #fff !important;
+  border: 1px solid #CCC;
+}
+.overflow-hidden.rounded:has(> .cursor-text pre.shiki) pre.shiki {
+  background: transparent !important;
+  border: none !important;
+}
+.overflow-hidden.rounded:has(> .cursor-text pre.shiki) pre.shiki,
+.overflow-hidden.rounded:has(> .cursor-text pre.shiki) pre.shiki * {
+  color: #000 !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+.overflow-hidden.rounded:has(> .cursor-text pre.shiki) textarea {
+  caret-color: #000 !important;
+}
+.overflow-hidden.rounded:has(> .cursor-text pre.shiki) textarea::selection {
+  background: rgba(221, 248, 73, 0.6);
+}

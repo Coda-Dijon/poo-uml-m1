@@ -1,0 +1,33 @@
+=== 1. Réservations ===
+[Banque Galactique] débit de 24.0 (devise 42) sur le compte Léa
+[Holo → Léa] Course 1 confirmée : Navette, Terre → Proxima b, 24.0 crédits
+[Banque Galactique] débit de 80.0 (devise 42) sur le compte Omar
+[Holo → Omar] Course 2 confirmée : Téléporteur, Terre → Trappist-1e, 80.0 crédits
+[Banque Galactique] débit de 889.0 (devise 42) sur le compte Yuki
+[Holo → Yuki] Course 3 confirmée : Hyperwagon, Proxima b → Kepler-186f, 889.0 crédits
+[Banque Galactique] débit de 200.0 (devise 42) sur le compte Fret Express
+[Holo → Fret Express] Course 4 confirmée : Cargo, Terre → Proxima b, 200.0 crédits
+Réservation refusée pour Nina : plus de place : 4 places maximum
+Réservation refusée pour Zed : Type inconnu : SUBMARINE
+
+=== 2. Départs ===
+La navette décolle
+Bzzzt ! Téléportation
+Le wagon entre en hyperespace
+Départ refusé : la course 1 n'est pas en attente (FLYING)
+
+=== 3. Arrivées et annulations ===
+La navette s'amarre à Proxima b
+La navette fait le plein : 50 L de plasma
+[Holo → Léa] Bienvenue à Proxima b. Merci d'avoir voyagé avec Space Taxi !
+[Holo → Omar] Bienvenue à Trappist-1e. Merci d'avoir voyagé avec Space Taxi !
+[Banque Galactique] crédit de 200.0 (devise 42) sur le compte Fret Express
+[Holo → Fret Express] Course 4 annulée, vous êtes remboursé
+Annulation refusée : la course 3 ne peut plus être annulée (FLYING)
+
+=== 4. Bilan ===
+Course 1 (Léa, Navette) : ARRIVED
+Course 2 (Omar, Téléporteur) : ARRIVED
+Course 3 (Yuki, Hyperwagon) : FLYING
+Course 4 (Fret Express, Cargo) : CANCELLED
+Chiffre d'affaires : 993.0 crédits

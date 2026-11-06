@@ -1,0 +1,31 @@
+=== 1. Ouverture du Bureau central ===
+Casiers libres le 01/11/2026 : 4
+
+=== 2. Dépôts du 01/11/2026 ===
+Parapluie inversé (Dimension Miroir) → casier S1
+Montre à remonter le temps (Zone Fantôme) → casier S2
+Grimoire hurlant (Terre-616) → casier C1
+Dépôt refusé : aucun casier libre pour « Sabre laser instable »
+Casiers libres le 01/11/2026 : 1
+
+=== 3. Déclarations de perte ===
+Alice (Dimension Miroir) déclare la perte de « Parapluie inversé »
+Zoé (Terre-616) déclare la perte de « Montre à remonter le temps »
+Bob-Prime (Zone Fantôme) déclare la perte de « Montre à remonter le temps »
+Morgane (Terre-616) déclare la perte de « Grimoire hurlant »
+
+=== 4. Réclamations ===
+02/11/2026 · Réclamation refusée : Bob-Prime n'a pas déclaré la perte de « Parapluie inversé »
+02/11/2026 · Réclamation refusée : Zoé vient de Terre-616, « Montre à remonter le temps » vient de Zone Fantôme
+04/11/2026 · Réclamation refusée : « Montre à remonter le temps » s'est évaporé le 03/11/2026
+05/11/2026 · Alice récupère « Parapluie inversé »
+06/11/2026 · Réclamation refusée : « Parapluie inversé » a déjà été restitué
+10/11/2026 · Morgane récupère « Grimoire hurlant »
+
+=== 5. Retour du sabre le 10/11/2026 ===
+Casiers libres le 10/11/2026 : 4
+Sabre laser instable (Zone Fantôme) → casier C1
+
+=== 6. Bilan du 10/11/2026 ===
+Casier C1 : Sabre laser instable (Zone Fantôme)
+Casiers libres le 10/11/2026 : 3

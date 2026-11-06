@@ -1,0 +1,22 @@
+# Mac
+.DS_Store
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+
+### Java / Maven
+target/
+*.class
+*.log
+
+### Approval tests
+*.received.*
+.approval_tests_temp/
+
+### Slidev
+slides/node_modules/
+slides/dist/
+slides/.slidev/
+slides/exports/
+*-export.pdf

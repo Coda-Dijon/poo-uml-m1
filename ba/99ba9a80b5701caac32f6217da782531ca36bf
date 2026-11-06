@@ -1,0 +1,19 @@
+slides/theme/styles/components.css
+  s_c3cef38b402f40::t_698a1f79589598 628-648
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ba99ba9a80b5701caac32f6217da782531ca36bf",
+  "prompts": {},
+  "sessions": {
+    "s_c3cef38b402f40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6827b6fb-9b13-409b-976b-bb2ce9ae49d8",
+        "model": "unknown"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
